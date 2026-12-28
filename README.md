@@ -2,7 +2,7 @@
 
 A beginner-friendly, interview-ready repository for learning and revising **Machine Learning (ML)**, **Deep Learning (DL)**, **AI / Generative AI (AI)**, and **Agentic AI (A-AI)**.
 
-> **Total notebooks:** **70** (60 clean with 0 saved errors, **195 embedded PNG diagrams & benchmark charts**).  
+> **Total notebooks:** **73** (63 clean with 0 saved errors, **210 embedded PNG diagrams & benchmark charts**).  
 > Every newly added notebook runs **100% offline** with **PyTorch (CPU) + scikit-learn + NumPy + Matplotlib** — no API keys, no Ollama server, no internet downloads required — and also opens cleanly in **Google Colab**.
 
 ---
@@ -105,7 +105,7 @@ A beginner-friendly, interview-ready repository for learning and revising **Mach
 
 ---
 
-## 4. Agentic AI (`A-AI/`) — 11 Notebooks (11/11 Clean) + 5 Demo Scripts
+## 4. Agentic AI (`A-AI/`) — 14 Notebooks (14/14 Clean) + 5 Demo Scripts
 
 | Priority | Concept | Notebook | Colab | Status |
 | :-: | :--- | :--- | :-: | :-: |
@@ -117,6 +117,9 @@ A beginner-friendly, interview-ready repository for learning and revising **Mach
 | P1 | Agentic RAG (CRAG, Self-RAG, Routing) | [`A-AI/Agentic_RAG_and_Workflows.ipynb`](A-AI/Agentic_RAG_and_Workflows.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/Agentic_RAG_and_Workflows.ipynb) | NEW / OK |
 | P1 | Agent Evals, Observability & Tracing | [`A-AI/Agent_Evals_Observability_and_Tracing.ipynb`](A-AI/Agent_Evals_Observability_and_Tracing.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/Agent_Evals_Observability_and_Tracing.ipynb) | NEW / OK |
 | P1 | Agent Safety, Guardrails & HITL | [`A-AI/Agent_Safety_Guardrails_and_HITL.ipynb`](A-AI/Agent_Safety_Guardrails_and_HITL.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/Agent_Safety_Guardrails_and_HITL.ipynb) | NEW / OK |
+| P1 | AWS Agentic AI Services & Architecture | [`A-AI/AWS_Agentic_AI_Services_and_Architecture.ipynb`](A-AI/AWS_Agentic_AI_Services_and_Architecture.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/AWS_Agentic_AI_Services_and_Architecture.ipynb) | NEW / OK |
+| P1 | Azure Agentic AI Services & Architecture | [`A-AI/Azure_Agentic_AI_Services_and_Architecture.ipynb`](A-AI/Azure_Agentic_AI_Services_and_Architecture.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/Azure_Agentic_AI_Services_and_Architecture.ipynb) | NEW / OK |
+| P1 | GCP Agentic AI Services & Architecture | [`A-AI/GCP_Agentic_AI_Services_and_Architecture.ipynb`](A-AI/GCP_Agentic_AI_Services_and_Architecture.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/GCP_Agentic_AI_Services_and_Architecture.ipynb) | NEW / OK |
 | Demo | Hugging Face Demo | [`A-AI/hugging_face_demo.ipynb`](A-AI/hugging_face_demo.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/hugging_face_demo.ipynb) | Demo |
 | Demo | LangChain Demo (requires Ollama) | [`A-AI/langchain_demo.ipynb`](A-AI/langchain_demo.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/langchain_demo.ipynb) | Demo |
 | Demo | LangGraph Demo (requires Ollama) | [`A-AI/langgraph_demo.ipynb`](A-AI/langgraph_demo.ipynb) | [Open](https://colab.research.google.com/github/rat-it/MyAI/blob/main/A-AI/langgraph_demo.ipynb) | Demo |
@@ -128,7 +131,7 @@ A beginner-friendly, interview-ready repository for learning and revising **Mach
 | Workload | Best Choice | Why |
 | :--- | :--- | :--- |
 | All 30 ML notebooks | **Local (`AI/ai_env`) or Colab** | Runs in < 20s on CPU, zero extra installs. |
-| All 34 new PyTorch/AI/A-AI notebooks | **Local (`AI/ai_env`) or Colab** | 100% offline, deterministic, runs in 5–40s on CPU. |
+| All 37 new PyTorch/AI/A-AI/Cloud notebooks | **Local (`AI/ai_env`) or Colab** | 100% offline, deterministic, runs in 5–40s on CPU. |
 | The 10 legacy TensorFlow `DL/` notebooks | **Google Colab** | Avoids local Windows TensorFlow DLL issues completely. |
 | Scaling DL to CIFAR-10 / ImageNet / real U-Net / Diffusion | **Google Colab (Free T4 GPU)** | 10–30× faster training with 16 GB VRAM. |
 | Fine-tuning real 1B–7B LLMs with LoRA / QLoRA | **Google Colab (Free T4 GPU)** | Needs GPU VRAM + fast Hugging Face downloads. |
